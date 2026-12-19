@@ -2,9 +2,7 @@
 
 多功能 Discord 機器人：音樂、防炸群、AI 助理、驗證、客服單、YouTube 通知、統計與伺服器管理。
 
-**版本**：V3.9.9
-
-**English：** [English README](https://github.com/philomeow/test-meow-en)
+**版本**：V4.0.0
 
 ---
 
@@ -95,4 +93,4 @@
 
 ---
 
-© 測試喵 · [服務條款](https://testmeow-app.pages.dev/) · [隱私權政策](https://testmeow-bot.pages.dev/) · [English](https://github.com/philomeow/test-meow-en)
+© 測試喵 · [服務條款](https://testmeow-app.pages.dev/) · [隱私權政策](https://testmeow-bot.pages.dev/)
