@@ -93,4 +93,4 @@
 
 ---
 
-© 測試喵 · [服務條款](https://testmeow-app.pages.dev/) · [隱私權政策](https://testmeow-bot.pages.dev/)
+© 測試喵 · [服務條款](https://testmeow-app.pages.dev/) · [隱私權政策](https://testmeow-bot.pages.dev/) · [English](https://github.com/philomeow/test-meow/blob/main/README-EN.md)
