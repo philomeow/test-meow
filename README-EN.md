@@ -2,7 +2,7 @@
 
 A multi-purpose Discord bot for music, anti-nuke, AI chat, verification, tickets, YouTube alerts, stats, and server tools.
 
-**Version:** V4.0.0
+**Version:** V4.0.1
 
 ---
 
